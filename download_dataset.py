@@ -10,7 +10,6 @@ Python 3.11+, стандартная библиотека (ничего уста
 Для загрузки ВCЕГО NOIZEUS (все восемь типов шума):
     python download_dataset.py --all-noises
 """
-"Давлатов Мансур МТ-202"
 from __future__ import annotations
 
 import argparse
