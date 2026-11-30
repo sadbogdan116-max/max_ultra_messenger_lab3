@@ -1,6 +1,6 @@
 """Этап 4: частотная фильтрация речи с помощью scipy.signal и сохранение WAV."""
 """Исмаилов Богдан мт-202"""
-
+"""Давлатов Мансур мт-202"""
 from __future__ import annotations
 
 from pathlib import Path
